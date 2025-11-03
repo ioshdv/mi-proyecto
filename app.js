@@ -1,7 +1,8 @@
-//Funcion para saludar
+// Funcion para saludar
+let nombre = "Luk";
+
 function saludar(nombre) {
-  console.log(`Hola, \${nombre}!`);
-  }
+    console.log(`Hola, ${nombre}!`);
+}
 
-saludar("Desarrollador");
-
+saludar("Soy " + nombre + ", Desarrollador");
